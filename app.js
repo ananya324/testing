@@ -8,5 +8,8 @@ app.get("/", (req, res) => {
 app.get("/health", (req, res) => {
   res.json({ status: "ok" });
 });
+app.get("/about", (req, res) => {
+  res.json({ name: "ci-cd-practice", version: "1.0.0" });
+});
 
 module.exports = app;

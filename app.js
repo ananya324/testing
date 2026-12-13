@@ -10,5 +10,8 @@ app.get("/health", (req, res) => {
 app.get("/about", (req, res) => {
   res.json({ name: "ci-cd-practice", version: "1.0.0" });
 });
+app.get("/untested", (req, res) => {
+  res.json({ secret: "no test for me" });
+});
 
 module.exports = app;

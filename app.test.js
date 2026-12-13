@@ -13,9 +13,14 @@ describe("API tests", () => {
     expect(res.statusCode).toBe(200);
     expect(res.body.status).toBe("ok");
   });
-  test("GET /about returns version",async () =>{
+  test("GET /about returns version", async () => {
     const res = await request(app).get("/about");
     expect(res.body.name).toBe("ci-cd-practice");
     expect(res.body.version).toBe("1.0.0");
-  })
+  });
+  test("GET /untested returns secret", async () => {
+    const res = await request(app).get("/untested");
+    expect(res.statusCode).toBe(200);
+    expect(res.body.secret).toBe("no test for me");
+  });
 });

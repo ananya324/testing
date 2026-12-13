@@ -10,6 +10,5 @@ app.get("/health", (req, res) => {
 app.get("/about", (req, res) => {
   res.json({ name: "ci-cd-practice", version: "1.0.0" });
 });
-const unused = 5;
 
 module.exports = app;

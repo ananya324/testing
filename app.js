@@ -13,5 +13,6 @@ app.get("/about", (req, res) => {
 app.get("/untested", (req, res) => {
   res.json({ secret: "no test for me" });
 });
+//we crazy
 
 module.exports = app;
